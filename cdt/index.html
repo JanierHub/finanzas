@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es-CO"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora de CDT · Cuánto ganas con tu inversión</title><meta name="description" content="Calcula cuánto ganas en un CDT según el monto, la tasa efectiva anual y el plazo en días. Incluye la retención en la fuente. Gratis."><link rel="canonical" href="https://janierhub.github.io/finanzas/cdt/">
+<style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f6f7fb;color:#1c2030;line-height:1.55}
+a{color:#2b5cd9}.c{max-width:900px;margin:0 auto;padding:0 18px}header{background:#fff;border-bottom:1px solid #e3e6ef}
+header .c{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 18px}
+.logo{font-weight:800;text-decoration:none;color:#1c2030}.logo b{background:#2b5cd9;color:#fff;border-radius:6px;padding:1px 6px;margin-right:4px}
+nav a{margin-left:14px;text-decoration:none;font-weight:600;font-size:.95rem}h1{font-size:1.7rem;line-height:1.2;margin:22px 0 8px}
+.panel{background:#fff;border:1px solid #e3e6ef;border-radius:12px;padding:18px;margin:16px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.card{background:#fff;border:1px solid #e3e6ef;border-radius:12px;padding:18px}
+.card h3{margin:0 0 6px}label{display:block;font-weight:600;margin:10px 0 4px;font-size:.92rem}
+input,select{width:100%;padding:10px;border:1px solid #cfd4e2;border-radius:8px;font-size:1rem}
+.btn{background:#2b5cd9;color:#fff;border:0;border-radius:8px;padding:10px 16px;font-size:1rem;font-weight:600;cursor:pointer}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}table{width:100%;border-collapse:collapse;margin-top:10px}td,th{padding:7px;border-bottom:1px solid #eceef4;text-align:left}
+.total{font-size:1.1rem}.total strong{display:block;font-size:1.8rem;color:#2b5cd9}.nota{color:#5b6275;font-size:.9rem}
+.art h2{font-size:1.25rem}footer{margin-top:40px;padding:22px 0;color:#5b6275;font-size:.9rem;border-top:1px solid #e3e6ef}footer a{margin-right:14px}
+@media(max-width:600px){.row{grid-template-columns:1fr}nav a{margin-left:0;margin-right:12px}}</style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6552617333444528" crossorigin="anonymous"></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo se calcula el rendimiento de un CDT?", "acceptedAnswer": {"@type": "Answer", "text": "Con la tasa efectiva anual: rendimiento = monto × ((1 + EA)^(días/365) − 1). Esta calculadora usa esa fórmula."}}, {"@type": "Question", "name": "¿Me descuentan retención en la fuente?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, sobre los rendimientos se aplica retención en la fuente. Dejamos 4 % por defecto como referencia, pero confirma el porcentaje con tu banco y cámbialo si es distinto."}}, {"@type": "Question", "name": "¿Puedo retirar antes del plazo?", "acceptedAnswer": {"@type": "Answer", "text": "Normalmente no: el CDT es a término fijo. Por eso conviene elegir un plazo en el que no necesites el dinero."}}]}</script></head><body>
+<header><div class="c"><a class="logo" href="../"><b>JF</b> Finanzas</a>
+<nav><a href="../credito/">Crédito</a><a href="../cdt/">CDT</a><a href="../4x1000/">4x1000</a></nav></div></header>
+<main><div class="c">
+<h1>Calculadora de CDT</h1><p>Cuánto recibes al vencer tu CDT, después de retención.</p>
+<div class="panel"><div class="row"><div><label for="m">Monto a invertir (COP)</label><input id="m" inputmode="numeric" value="5.000.000"></div>
+<div><label for="t">Tasa efectiva anual (%)</label><input id="t" inputmode="decimal" value="10"></div></div>
+<div class="row"><div><label for="d">Plazo (días)</label><input id="d" inputmode="numeric" value="360"></div><div><label for="rf">Retención en la fuente (%)</label><input id="rf" inputmode="decimal" value="4"></div></div></div>
+<div class="panel" id="r" aria-live="polite"></div>
+<article class="panel art"><h2>Preguntas frecuentes</h2><h3>¿Cómo se calcula el rendimiento de un CDT?</h3><p>Con la tasa efectiva anual: rendimiento = monto × ((1 + EA)^(días/365) − 1). Esta calculadora usa esa fórmula.</p><h3>¿Me descuentan retención en la fuente?</h3><p>Sí, sobre los rendimientos se aplica retención en la fuente. Dejamos 4 % por defecto como referencia, pero confirma el porcentaje con tu banco y cámbialo si es distinto.</p><h3>¿Puedo retirar antes del plazo?</h3><p>Normalmente no: el CDT es a término fijo. Por eso conviene elegir un plazo en el que no necesites el dinero.</p><p class="nota">Resultado orientativo; las tasas cambian. Verifica con tu entidad.</p></article>
+</div></main>
+<footer><div class="c">© 2026 Janier Quiñones · Gratis y sin registro.<br>
+<a href="https://janierhub.github.io/">Más herramientas</a><a href="https://janierhub.github.io/privacidad/">Privacidad</a><a href="mailto:janierfarid@gmail.com">Contacto</a></div></footer>
+<script>const $=id=>document.getElementById(id);const num=v=>Number(String(v).replace(/[^0-9,.]/g,'').replace(/\./g,'').replace(',','.'))||0;
+const cop=n=>'$'+Math.round(n).toLocaleString('es-CO');const dec=v=>parseFloat(String(v).replace(',','.'))||0;function fmt(e){const n=num(e.target.value);e.target.value=n?Math.round(n).toLocaleString('es-CO'):'';}
+function calc(){const P=num($('m').value),ea=dec($('t').value)/100,d=Math.round(num($('d').value)),rf=dec($('rf').value)/100;if(!P||!d){$('r').innerHTML='<p class="nota">Ingresa monto y plazo.</p>';return;}
+const g=P*(Math.pow(1+ea,d/365)-1),ret=g*rf;$('r').innerHTML=`<div class="total">Recibes al final<strong>${cop(P+g-ret)}</strong></div><table><tr><td>Rendimiento bruto</td><td>${cop(g)}</td></tr><tr><td>Retención en la fuente (${(rf*100).toString().replace('.',',')} %)</td><td>−${cop(ret)}</td></tr><tr><td>Ganancia neta</td><td>${cop(g-ret)}</td></tr></table>`;}
+$('m').addEventListener('input',fmt);['m','t','d','rf'].forEach(x=>$(x).addEventListener('input',calc));calc();</script>
+</body></html>
